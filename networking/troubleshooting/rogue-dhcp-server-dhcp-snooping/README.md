@@ -95,7 +95,7 @@ After these corrections, DSW1's routing table showed the route to ASW4's network
 
 With the necessary routing information available, SSH access to ASW4 became possible from the Admin PC using the provided credentials.
 
-The `show interfaces status` command was used to identify each ASW4 interface and the device connected to it:
+The interface status command was used to identify each ASW4 interface and the device connected to it:
 
 ```text
 show interfaces status
