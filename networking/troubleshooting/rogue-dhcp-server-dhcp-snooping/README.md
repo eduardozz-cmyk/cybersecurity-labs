@@ -160,7 +160,7 @@ The HR PCs initially had incorrect addresses:
 | HR1 | `20.20.20.2` | `10.1.40.10` |
 | HR2 | `20.20.20.1` | `10.1.40.11` |
 
-The DHCP leases were renewed, allowing the PCs to obtain valid addresses from the legitimate DHCP server. The remaining affected PCs were also renewed and checked after routing was restored.
+The `ipconfig /renew` command was used on the PCs to renew their DHCP leases and obtain new IP addresses from the legitimate DHCP server. The remaining affected PCs were also renewed using the same command and checked after routing was restored.
 
 All PCs received valid IP configurations, and the Packet Tracer activity reported completion.
 
