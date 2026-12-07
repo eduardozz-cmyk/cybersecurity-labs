@@ -166,10 +166,6 @@ DNS translates hostnames into IP addresses, allowing devices to communicate usin
 
 An A record maps a hostname to an IPv4 address. The ASW8 record correctly pointed to `172.31.1.8`.
 
-### DHCP Scopes
-
-DHCP distributes network configuration to clients, including their DNS server address. Incorrect DNS information in a DHCP scope can prevent clients from resolving hostnames even when the DNS service itself is functioning correctly.
-
 ### DNS vs. IP Connectivity
 
 Successfully pinging a DNS server only confirms IP connectivity. It does not guarantee that the server is responding to DNS queries.
