@@ -19,9 +19,15 @@ My approach is based on building, testing, troubleshooting, and understanding ho
 
 ### Networking
 
-Practical network configurations and troubleshooting scenarios, including routing, switching, network services, and multi-site networks.
+Practical network configurations covering IP addressing, subnetting, routing, switching, VLANs, and network services.
 
 [Explore Networking Labs](networking/)
+
+### Troubleshooting
+
+Hands-on troubleshooting scenarios focused on identifying root causes, analyzing network behavior, and resolving connectivity and configuration issues.
+
+[Explore Networking Troubleshooting](troubleshooting/networking/)
 
 ### Linux & System Administration
 
