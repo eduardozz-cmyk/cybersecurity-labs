@@ -132,9 +132,9 @@ The connected computer uses the access VLAN, while the IP phone uses the voice V
 
 ### CDP (Cisco Discovery Protocol)
 
-CDP is a Cisco proprietary neighbor-discovery protocol.
+CDP is a Cisco proprietary Layer 2 protocol that allows directly connected Cisco devices to discover information about their neighboring devices.
 
-In this lab, the phone relied on CDP to learn which voice VLAN it should use. Although the voice VLAN was already configured on the switchport, disabling CDP on the interface prevented the phone from learning that information.
+In this lab, the IP phone relied on CDP to learn which voice VLAN it should use. Although the voice VLAN was already configured on the switchport, disabling CDP on the interface prevented the phone from learning that information.
 
 ### Global and Interface-Level Configuration
 
